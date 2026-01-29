@@ -6,7 +6,7 @@
 /*   By: mtodzzi <mtodzzi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/27 15:04:06 by mtodzzi           #+#    #+#             */
-/*   Updated: 2026/01/29 11:16:44 by mtodzzi          ###   ########.fr       */
+/*   Updated: 2026/01/29 11:37:03 by mtodzzi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -56,4 +56,3 @@ void	sort_array(int *arr, int size)
 	if (size > 1)
 		quick_sort(arr, 0, size - 1);
 }
-
