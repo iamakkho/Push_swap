@@ -6,7 +6,7 @@
 /*   By: mtodzzi <mtodzzi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/27 15:04:06 by mtodzzi           #+#    #+#             */
-/*   Updated: 2026/01/29 10:58:25 by mtodzzi          ###   ########.fr       */
+/*   Updated: 2026/01/29 11:10:17 by mtodzzi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,9 +23,9 @@ static void	swap(int *a, int *b)
 
 static int	partition(int *arr, int left, int right)
 {
-	int			mid;
-	int			i;
-	size_t		j;
+	int		mid;
+	int		i;
+	int		j;
 
 	mid = arr[right];
 	i = left;
