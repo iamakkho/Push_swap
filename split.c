@@ -6,7 +6,7 @@
 /*   By: mtodzzi <mtodzzi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/28 08:43:24 by mtodzzi           #+#    #+#             */
-/*   Updated: 2026/01/28 13:59:59 by mtodzzi          ###   ########.fr       */
+/*   Updated: 2026/01/29 10:59:10 by mtodzzi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,9 +44,9 @@ static int	word_len(const char *s)
 	return (i);
 }
 
-static void	copy_word(char *dst, const char *src, int *word_len)
+static int	copy_word(char *dst, const char *src)
 {
-	int	i;
+	size_t	i;
 
 	i = 0;
 	while (src[i] && !is_space(src[i]))
@@ -55,13 +55,13 @@ static void	copy_word(char *dst, const char *src, int *word_len)
 		i++;
 	}
 	dst[i] = '\0';
-	*word_len = i;
+	return (i);
 }
 
 char	**ft_split(const char *s)
 {
 	char	**tab;
-	int		i;
+	size_t	i;
 	int		len;
 
 	tab = malloc(sizeof(char *) * (count_words(s) + 1));
@@ -77,7 +77,7 @@ char	**ft_split(const char *s)
 		tab[i] = malloc(word_len(s) + 1);
 		if (!tab[i])
 			return (free_split(tab), NULL);
-		copy_word(tab[i], s, &len);
+		len = copy_word(tab[i], s);
 		s += len;
 		i++;
 	}

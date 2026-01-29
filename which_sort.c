@@ -6,7 +6,7 @@
 /*   By: mtodzzi <mtodzzi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/28 10:47:50 by mtodzzi           #+#    #+#             */
-/*   Updated: 2026/01/28 14:07:34 by mtodzzi          ###   ########.fr       */
+/*   Updated: 2026/01/29 10:59:23 by mtodzzi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,23 +14,23 @@
 
 static int	find_min_index(t_stack *a)
 {
-	t_node	*node;
+	t_node	*current;
 	int		min;
 	int		min_idx;
-	int		i;
+	size_t	i;
 
-	node = a->head;
-	min = node->value;
+	current = a->head;
+	min = current->value;
 	min_idx = 0;
 	i = 0;
-	while (node)
+	while (current)
 	{
-		if (node->value < min)
+		if (current->value < min)
 		{
-			min = node->value;
+			min = current->value;
 			min_idx = i;
 		}
-		node = node->next;
+		current = current->next;
 		i++;
 	}
 	return (min_idx);

@@ -6,7 +6,7 @@
 /*   By: mtodzzi <mtodzzi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/01/27 15:07:27 by mtodzzi           #+#    #+#             */
-/*   Updated: 2026/01/29 09:07:55 by mtodzzi          ###   ########.fr       */
+/*   Updated: 2026/01/29 10:57:39 by mtodzzi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@ static int	bsearch_idex(int *arr, int num, int x)
 static int	*stack_to_array(t_stack *a)
 {
 	int		*arr;
-	size_t		i;
+	size_t	i;
 	t_node	*current;
 
 	arr = malloc(sizeof(int) * a->size);
